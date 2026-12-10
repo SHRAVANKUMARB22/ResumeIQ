@@ -1,0 +1,19 @@
+# API secrets
+.streamlit/secrets.toml
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Personal resume data
+data/resumes/
+data/processed/
+
+# Backup and test files
+app_backup.py
+app_phase1_backup.py
+test_gemini.py
+
+# Streamlit cache
+.streamlit/cache/

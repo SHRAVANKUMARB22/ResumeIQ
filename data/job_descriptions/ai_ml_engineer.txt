@@ -1,0 +1,43 @@
+# Job Title: AI/ML Engineer
+
+## Job Description
+
+We are looking for an enthusiastic AI/ML Engineer to develop and implement intelligent applications using Machine Learning, Deep Learning, and Generative AI technologies.
+
+## Responsibilities
+
+- Develop and implement machine learning models.
+- Build AI-powered applications using Python.
+- Work with Large Language Models (LLMs), LangChain, and Retrieval-Augmented Generation (RAG).
+- Develop REST APIs using FastAPI or Flask.
+- Build and integrate vector databases such as FAISS.
+- Work with data preprocessing and model evaluation.
+- Collaborate with frontend developers to integrate AI solutions.
+- Deploy applications using AWS or other cloud platforms.
+
+## Required Technical Skills
+
+- Python programming.
+- Machine Learning and Deep Learning.
+- Scikit-learn and TensorFlow or PyTorch.
+- Generative AI and Large Language Models.
+- LangChain and RAG pipelines.
+- Prompt Engineering.
+- FastAPI or Flask.
+- SQL and MongoDB.
+- Git and GitHub.
+- Basic knowledge of AWS.
+
+## Preferred Skills
+
+- React.js and JavaScript.
+- OpenCV.
+- HuggingFace Transformers.
+- Docker.
+- Natural Language Processing (NLP).
+
+## Qualifications
+
+- Bachelor's degree in Computer Science, Artificial Intelligence, or a related field.
+- Strong problem-solving and analytical skills.
+- Good understanding of software development principles.

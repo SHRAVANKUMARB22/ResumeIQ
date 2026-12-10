@@ -1,0 +1,6 @@
+
+streamlit
+google-genai
+PyMuPDF
+pandas
+scikit-learn
